@@ -1,0 +1,6 @@
+{
+  "name": "Md Alahi Mondol Portfolio",
+  "description": "A high-end, interactive, and beautifully animated portfolio for Md Alahi Mondol, combining psychology, healthcare operations, and smart AI chat capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
